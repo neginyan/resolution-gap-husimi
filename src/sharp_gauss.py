@@ -45,7 +45,7 @@ def thermal(sig):
 
 if __name__ == "__main__":
     OUT = sys.argv[1]; OUTDIR = os.path.dirname(os.path.abspath(OUT))
-    res = {"d2": [], "d3": [], "u28_excess": []}
+    res = {"d2": [], "d3": [], "earlier_twomode_excess": []}
     # ---- d = 2, V = cos q1 + (1/2) cos q2, kappa = 1/4
     kap = 0.25
     for sig in (1e-2, 1e-3, 1e-4, 1e-5):
@@ -95,14 +95,14 @@ if __name__ == "__main__":
             for h, run in d["runs"].items():
                 best = min((r for r in run["products"] if r["effective_kappa"]), key=lambda r: r["effective_kappa"])
                 s = run["sigma"]; J = best["J"]
-                res["u28_excess"].append({"hbar": float(h), "sigma": s, "J": J, "kappa_eff": best["effective_kappa"],
+                res["earlier_twomode_excess"].append({"hbar": float(h), "sigma": s, "J": J, "kappa_eff": best["effective_kappa"],
                                           "diff_over_sigma": (best["effective_kappa"] - kap) * (J - 1) / J / s})
         else:
             for h, v in d.items():
                 rows = [r for r in v["rows"] if r["valid"]]
                 best = min(rows, key=lambda r: r["effective_kappa"]); s = sqrt(float(h) / 2); J = best["J"]
-                res["u28_excess"].append({"hbar": float(h), "sigma": s, "J": J, "kappa_eff": best["effective_kappa"],
+                res["earlier_twomode_excess"].append({"hbar": float(h), "sigma": s, "J": J, "kappa_eff": best["effective_kappa"],
                                           "diff_over_sigma": (best["effective_kappa"] - kap) * (J - 1) / J / s})
-    for r in res["u28_excess"]:
+    for r in res["earlier_twomode_excess"]:
         print("two-mode hbar %.4f sigma %.4f J %.3f kappa_eff %.3f  (main - bound)/sigma %.3f" % (r["hbar"], r["sigma"], r["J"], r["kappa_eff"], r["diff_over_sigma"]))
     json.dump(res, open(OUT, "w"), indent=1)

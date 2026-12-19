@@ -6,7 +6,7 @@
 
 Code and stored outputs for the paper
 
-> Taishi Namba, *The Fisher information at the Husimi scale decides how closely the coarse-grained entropy production of quantum states can approach the maximal strain rate*, doi:[`<paper concept DOI>`](https://doi.org/<paper concept DOI>).
+> Taishi Namba, *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate*, doi:[`<paper concept DOI>`](https://doi.org/<paper concept DOI>).
 
 A quantum state is observed through a Gaussian blur of width σ in phase space, and its entropy production along a Hamiltonian flow with *d* degrees of freedom is compared with the maximal strain rate.
 At the Husimi scale (the blur of minimum uncertainty, η = ħ/(2σ²) = 1) one quantity decides how close the two can come: the Fisher information *J* of the Husimi function, measured in units of σ⁻².
@@ -26,7 +26,7 @@ python3 verify/verify_all.py            # about ten seconds
 bash src/run_all.sh                     # full run, about forty minutes
 ```
 
-`verify/verify_all.py` reruns the fast scripts (constants, the sharpness construction, the examples of the Wehrl-entropy bound, the sign of the Moyal term, the figures; outputs in `out/quick/`) and then checks every number printed in the paper against the outputs, those of the quick run where it made them and the stored outputs of a full run in `out/` otherwise.
+`verify/verify_all.py` reruns the fast scripts (constants, the sharpness construction, the examples of the Wehrl-entropy bound, the sign of the Moyal term, the figures; outputs in `out/quick/`) and then checks the numerical results of the paper against the outputs, those of the quick run where it made them and the stored outputs of a full run in `out/` otherwise.
 It prints `PASS` or `FAIL` for each item and the number of items that pass, and exits with code 0 only if all pass.
 `python3 verify/verify_all.py --numbers` checks the stored outputs only (seconds); `--full` reruns everything first.
 `src/run_all.sh` rewrites `out/` and `figs/` and ends with `RUN ALL DONE`.

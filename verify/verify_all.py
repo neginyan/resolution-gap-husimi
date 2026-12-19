@@ -1,5 +1,5 @@
 """Verification of the numbers and checks of the paper
-"The Fisher information at the Husimi scale decides how closely the coarse-grained entropy production of quantum
+"The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum
 states can approach the maximal strain rate" (T. Namba).
 
     python3 verify/verify_all.py            # quick: rerun the fast scripts (about ten seconds),
@@ -298,7 +298,7 @@ def _():
 
 @item("App. H: earlier two-mode examples, (main - bound)/sigma = 0.76-0.87; kappa_eff 0.602 -> 0.389")
 def _():
-    d = J(q("sharp_gauss.json"))["u28_excess"]
+    d = J(q("sharp_gauss.json"))["earlier_twomode_excess"]
     v = [r["diff_over_sigma"] for r in d]; k = [r["kappa_eff"] for r in d]
     return abs(min(v) - 0.76) < 0.005 and abs(max(v) - 0.87) < 0.005 and abs(max(k) - 0.602) < 6e-4 and abs(min(k) - 0.389) < 6e-4, (v, k)
 
