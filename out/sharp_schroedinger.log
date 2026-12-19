@@ -1,0 +1,58 @@
+d2 sig 1e-02 J 2.000  1-G/J 0.143263  bound 0.125000  diff/sig 1.8263  1.1x broken False
+d2 sig 1e-02 J 1.800  1-G/J 0.131333  bound 0.111111  diff/sig 2.0222  1.1x broken False
+d2 sig 1e-02 J 1.500  1-G/J 0.107474  bound 0.083333  diff/sig 2.4140  1.1x broken False
+d2 sig 1e-02 J 1.200  1-G/J 0.071684  bound 0.041667  diff/sig 3.0018  1.1x broken False
+d2 sig 1e-02 J 1.100  1-G/J 0.055416  bound 0.022727  diff/sig 3.2689  1.1x broken False
+d2 sig 1e-03 J 2.000  1-G/J 0.126842  bound 0.125000  diff/sig 1.8420  1.1x broken True
+d2 sig 1e-03 J 1.800  1-G/J 0.113151  bound 0.111111  diff/sig 2.0397  1.1x broken True
+d2 sig 1e-03 J 1.500  1-G/J 0.085768  bound 0.083333  diff/sig 2.4351  1.1x broken True
+d2 sig 1e-03 J 1.200  1-G/J 0.044695  bound 0.041667  diff/sig 3.0283  1.1x broken True
+d2 sig 1e-03 J 1.100  1-G/J 0.026025  bound 0.022727  diff/sig 3.2979  1.1x broken False
+d2 sig 1e-04 J 2.000  1-G/J 0.125184  bound 0.125000  diff/sig 1.8436  1.1x broken True
+d2 sig 1e-04 J 1.800  1-G/J 0.111315  bound 0.111111  diff/sig 2.0415  1.1x broken True
+d2 sig 1e-04 J 1.500  1-G/J 0.083577  bound 0.083333  diff/sig 2.4373  1.1x broken True
+d2 sig 1e-04 J 1.200  1-G/J 0.041970  bound 0.041667  diff/sig 3.0310  1.1x broken True
+d2 sig 1e-04 J 1.100  1-G/J 0.023057  bound 0.022727  diff/sig 3.3008  1.1x broken True
+d2 sig 1e-05 J 2.000  1-G/J 0.125018  bound 0.125000  diff/sig 1.8437  1.1x broken True
+d2 sig 1e-05 J 1.800  1-G/J 0.111132  bound 0.111111  diff/sig 2.0416  1.1x broken True
+d2 sig 1e-05 J 1.500  1-G/J 0.083358  bound 0.083333  diff/sig 2.4375  1.1x broken True
+d2 sig 1e-05 J 1.200  1-G/J 0.041697  bound 0.041667  diff/sig 3.0312  1.1x broken True
+d2 sig 1e-05 J 1.100  1-G/J 0.022760  bound 0.022727  diff/sig 3.3011  1.1x broken True
+d3 sig 1e-02 J 1.200  1-G/J 0.077867  stair 0.041667 (thm2' 0.041667)  diff/sig 3.6201  1.1x False  wrong-order False
+d3 sig 1e-02 J 1.500  1-G/J 0.112420  stair 0.083333 (thm2' 0.083333)  diff/sig 2.9087  1.1x False  wrong-order True
+d3 sig 1e-02 J 1.800  1-G/J 0.135455  stair 0.111111 (thm2' 0.111111)  diff/sig 2.4344  1.1x False  wrong-order True
+d3 sig 1e-02 J 2.000  1-G/J 0.146973  stair 0.125000 (thm2' 0.125000)  diff/sig 2.1973  1.1x False  wrong-order True
+d3 sig 1e-02 J 2.200  1-G/J 0.169983  stair 0.147727 (thm2' 0.136364)  diff/sig 2.2255  1.1x False  wrong-order True
+d3 sig 1e-02 J 2.500  1-G/J 0.194623  stair 0.175000 (thm2' 0.150000)  diff/sig 1.9623  1.1x False  wrong-order True
+d3 sig 1e-02 J 3.000  1-G/J 0.224738  stair 0.208333 (thm2' 0.166667)  diff/sig 1.6405  1.1x True  wrong-order False
+d3 sig 1e-03 J 1.200  1-G/J 0.045319  stair 0.041667 (thm2' 0.041667)  diff/sig 3.6526  1.1x True  wrong-order True
+d3 sig 1e-03 J 1.500  1-G/J 0.086268  stair 0.083333 (thm2' 0.083333)  diff/sig 2.9346  1.1x True  wrong-order True
+d3 sig 1e-03 J 1.800  1-G/J 0.113567  stair 0.111111 (thm2' 0.111111)  diff/sig 2.4559  1.1x True  wrong-order True
+d3 sig 1e-03 J 2.000  1-G/J 0.127217  stair 0.125000 (thm2' 0.125000)  diff/sig 2.2166  1.1x True  wrong-order True
+d3 sig 1e-03 J 2.200  1-G/J 0.149972  stair 0.147727 (thm2' 0.136364)  diff/sig 2.2450  1.1x True  wrong-order True
+d3 sig 1e-03 J 2.500  1-G/J 0.176979  stair 0.175000 (thm2' 0.150000)  diff/sig 1.9793  1.1x True  wrong-order True
+d3 sig 1e-03 J 3.000  1-G/J 0.209988  stair 0.208333 (thm2' 0.166667)  diff/sig 1.6547  1.1x True  wrong-order False
+d3 sig 1e-04 J 1.200  1-G/J 0.042032  stair 0.041667 (thm2' 0.041667)  diff/sig 3.6559  1.1x True  wrong-order True
+d3 sig 1e-04 J 1.500  1-G/J 0.083627  stair 0.083333 (thm2' 0.083333)  diff/sig 2.9372  1.1x True  wrong-order True
+d3 sig 1e-04 J 1.800  1-G/J 0.111357  stair 0.111111 (thm2' 0.111111)  diff/sig 2.4581  1.1x True  wrong-order True
+d3 sig 1e-04 J 2.000  1-G/J 0.125222  stair 0.125000 (thm2' 0.125000)  diff/sig 2.2185  1.1x True  wrong-order True
+d3 sig 1e-04 J 2.200  1-G/J 0.147952  stair 0.147727 (thm2' 0.136364)  diff/sig 2.2469  1.1x True  wrong-order True
+d3 sig 1e-04 J 2.500  1-G/J 0.175198  stair 0.175000 (thm2' 0.150000)  diff/sig 1.9811  1.1x True  wrong-order True
+d3 sig 1e-04 J 3.000  1-G/J 0.208499  stair 0.208333 (thm2' 0.166667)  diff/sig 1.6561  1.1x True  wrong-order False
+U28 hbar 0.1000 sigma 0.2236 J 1.930 kappa_eff 0.602  (main - bound)/sigma 0.758
+U28 hbar 0.0500 sigma 0.1581 J 1.930 kappa_eff 0.522  (main - bound)/sigma 0.829
+U28 hbar 0.0250 sigma 0.1118 J 1.983 kappa_eff 0.429  (main - bound)/sigma 0.793
+U28 hbar 0.0125 sigma 0.0791 J 1.983 kappa_eff 0.389  (main - bound)/sigma 0.869
+d2 sig 0.100 J 2.0000 (target 2.00)  1-R 0.291741  1-G/J 0.293233  bound 0.125000  diff/sig 1.667  rem/sig +0.0298  1.1x broken False
+d2 sig 0.100 J 1.5000 (target 1.50)  1-R 0.303754  1-G/J 0.305336  bound 0.083336  diff/sig 2.204  rem/sig +0.0237  1.1x broken False
+d2 sig 0.100 J 1.2012 (target 1.20)  1-R 0.316209  1-G/J 0.317859  bound 0.041881  diff/sig 2.743  rem/sig +0.0198  1.1x broken False
+d2 sig 0.050 J 2.0000 (target 2.00)  1-R 0.212559  1-G/J 0.212977  bound 0.125000  diff/sig 1.751  rem/sig +0.0167  1.1x broken False
+d2 sig 0.050 J 1.5000 (target 1.50)  1-R 0.199091  1-G/J 0.199545  bound 0.083335  diff/sig 2.315  rem/sig +0.0136  1.1x broken False
+d2 sig 0.050 J 1.2009 (target 1.20)  1-R 0.186232  1-G/J 0.186717  bound 0.041830  diff/sig 2.888  rem/sig +0.0116  1.1x broken False
+d2 sig 0.005 J 2.0000 (target 2.00)  1-R 0.134171  1-G/J 0.134175  bound 0.125000  diff/sig 1.834  rem/sig +0.0015  1.1x broken True
+d3 sig 0.100 J 1.5001  1-R 0.348877  stair 0.083344  thm2' 0.083344  diff/sig 2.655  rem/sig +0.0226
+d3 sig 0.100 J 2.5000  1-R 0.354298  stair 0.175002  thm2' 0.150001  diff/sig 1.793  rem/sig +0.0318
+d3 sig 0.100 J 3.0000  1-R 0.358223  stair 0.208333  thm2' 0.166667  diff/sig 1.499  rem/sig +0.0348
+d3 sig 0.050 J 1.5000  1-R 0.222805  stair 0.083335  thm2' 0.083335  diff/sig 2.789  rem/sig +0.0133
+d3 sig 0.050 J 2.5000  1-R 0.269125  stair 0.175001  thm2' 0.150001  diff/sig 1.882  rem/sig +0.0180
+d3 sig 0.050 J 3.0000  1-R 0.287017  stair 0.208333  thm2' 0.166667  diff/sig 1.574  rem/sig +0.0195

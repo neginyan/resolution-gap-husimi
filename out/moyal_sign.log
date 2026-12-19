@@ -1,0 +1,85 @@
+0.200 1.0 one coherent state a J 1.0000 sJg +1.000000 = G +1.000000 E2 +2.86e-19 EM +5.63e-19 | res -8.49e-19 (0.000) | v1 res +2.78e-19 (0.000) | EM vs stored -7.86e-20
+0.200 1.0 three coherent state J 0.6752 sJg +0.621523 = G +0.621830 E2 -1.77e-03 EM +9.29e-05 | res +1.37e-03 (0.019) | v1 res +1.55e-03 (0.021) | EM vs stored +4.07e-20
+0.200 1.0 twelve random cohere J 0.5300 sJg +0.532695 = G +0.531504 E2 +7.64e-04 EM +5.00e-04 | res -7.28e-05 (0.001) | v1 res +9.26e-04 (0.014) | EM vs stored -2.17e-19
+0.200 1.0 lattice of 9 states  J 0.8279 sJg +0.827888 = G +0.827888 E2 +1.41e-20 EM -2.20e-20 | res +7.87e-21 (0.000) | v1 res -3.61e-20 (0.000) | EM vs stored +7.45e-20
+0.200 1.0 two states at q=pi/2 J 0.9495 sJg +0.949471 = G +0.949471 E2 +2.95e-19 EM -2.14e-19 | res -8.14e-20 (0.000) | v1 res -5.09e-19 (0.000) | EM vs stored -2.28e-19
+0.200 1.0 two states at q=pi/2 J 0.9570 sJg +0.956607 = G +0.956954 E2 +2.23e-19 EM -3.30e-04 | res -1.65e-05 (0.000) | v1 res -6.77e-04 (0.008) | EM vs stored -3.79e-19
+0.200 0.7 one coherent state a J 1.1765 sJg +1.176471 = G +1.176471 E2 +8.43e-18 EM +3.63e-16 | res +6.73e-15 (0.000) | v1 res +7.46e-15 (0.000) | EM vs stored -2.72e-20
+0.200 0.7 three coherent state J 0.8240 sJg +0.759163 = G +0.760091 E2 -3.21e-03 EM +3.33e-05 | res +2.25e-03 (0.023) | v1 res +2.32e-03 (0.023) | EM vs stored +5.42e-20
+0.200 0.7 twelve random cohere J 0.6704 sJg +0.671603 = G +0.670373 E2 +9.14e-04 EM +3.75e-04 | res -5.93e-05 (0.001) | v1 res +6.91e-04 (0.008) | EM vs stored +0.00e+00
+0.200 0.7 lattice of 9 states  J 1.0044 sJg +1.004370 = G +1.004370 E2 -6.23e-20 EM +3.42e-21 | res +5.89e-20 (0.000) | v1 res +6.57e-20 (0.000) | EM vs stored +1.26e-20
+0.200 0.7 two states at q=pi/2 J 1.1266 sJg +1.126612 = G +1.126612 E2 -1.53e-19 EM +1.27e-20 | res +1.40e-19 (0.000) | v1 res +1.65e-19 (0.000) | EM vs stored +1.07e-19
+0.200 0.7 two states at q=pi/2 J 1.1341 sJg +1.133879 = G +1.134082 E2 -4.10e-17 EM -1.88e-04 | res -1.38e-05 (0.000) | v1 res -3.90e-04 (0.003) | EM vs stored +1.63e-19
+0.200 0.4 one coherent state a J 1.4286 sJg +1.428571 = G +1.428571 E2 +4.55e-13 EM +3.28e-12 | res +8.08e-11 (0.000) | v1 res +8.73e-11 (0.000) | EM vs stored +3.55e-21
+0.200 0.4 three coherent state J 1.0780 sJg +1.003639 = G +1.006296 E2 -6.72e-03 EM -4.43e-06 | res +4.07e-03 (0.023) | v1 res +4.06e-03 (0.023) | EM vs stored +0.00e+00
+0.200 0.4 twelve random cohere J 0.9244 sJg +0.923262 = G +0.922168 E2 +8.91e-04 EM +1.98e-04 | res +5.50e-06 (0.000) | v1 res +4.01e-04 (0.002) | EM vs stored +2.71e-20
+0.200 0.4 lattice of 9 states  J 1.2767 sJg +1.276660 = G +1.276660 E2 -4.20e-19 EM +2.18e-20 | res +3.98e-19 (0.000) | v1 res +4.42e-19 (0.000) | EM vs stored +7.45e-21
+0.200 0.4 two states at q=pi/2 J 1.3854 sJg +1.385374 = G +1.385374 E2 -5.75e-19 EM -5.96e-20 | res +6.35e-19 (0.000) | v1 res +5.16e-19 (0.000) | EM vs stored +4.53e-20
+0.200 0.4 two states at q=pi/2 J 1.3920 sJg +1.391879 = G +1.391954 E2 -1.45e-12 EM -6.35e-05 | res -1.10e-05 (0.000) | v1 res -1.38e-04 (0.001) | EM vs stored +1.36e-20
+0.100 1.0 one coherent state a J 1.0000 sJg +1.000000 = G +1.000000 E2 +2.15e-20 EM +3.27e-19 | res -3.49e-19 (0.000) | v1 res +3.05e-19 (0.000) | EM vs stored +2.84e-20
+0.100 1.0 three coherent state J 0.6475 sJg +0.622927 = G +0.622345 E2 -1.18e-04 EM +2.45e-04 | res +4.55e-04 (0.013) | v1 res +9.45e-04 (0.026) | EM vs stored +1.08e-19
+0.100 1.0 twelve random cohere J 0.4212 sJg +0.434489 = G +0.433418 E2 +9.28e-04 EM +2.74e-04 | res -1.32e-04 (0.005) | v1 res +4.16e-04 (0.014) | EM vs stored +0.00e+00
+0.100 1.0 lattice of 9 states  J 0.7084 sJg +0.708407 = G +0.708407 E2 -5.25e-20 EM -8.99e-21 | res +6.15e-20 (0.000) | v1 res +4.35e-20 (0.000) | EM vs stored -7.37e-21
+0.100 1.0 two states at q=pi/2 J 0.9085 sJg +0.908522 = G +0.908522 E2 -7.41e-20 EM +6.43e-20 | res +9.79e-21 (0.000) | v1 res +1.38e-19 (0.000) | EM vs stored +7.40e-21
+0.100 1.0 two states at q=pi/2 J 0.9213 sJg +0.920768 = G +0.921338 E2 +1.30e-19 EM -5.56e-04 | res -1.35e-05 (0.000) | v1 res -1.13e-03 (0.026) | EM vs stored +0.00e+00
+0.100 0.7 one coherent state a J 1.1765 sJg +1.176471 = G +1.176471 E2 +1.73e-20 EM +1.96e-19 | res -2.13e-19 (0.000) | v1 res +1.79e-19 (0.000) | EM vs stored +4.58e-20
+0.100 0.7 three coherent state J 0.7550 sJg +0.711872 = G +0.711419 E2 -6.74e-04 EM +1.43e-04 | res +9.83e-04 (0.021) | v1 res +1.27e-03 (0.027) | EM vs stored +8.13e-20
+0.100 0.7 twelve random cohere J 0.5223 sJg +0.533536 = G +0.532176 E2 +1.28e-03 EM +2.25e-04 | res -1.44e-04 (0.004) | v1 res +3.06e-04 (0.008) | EM vs stored +2.71e-20
+0.100 0.7 lattice of 9 states  J 0.8776 sJg +0.877605 = G +0.877605 E2 -2.87e-21 EM -5.41e-21 | res +8.27e-21 (0.000) | v1 res -2.54e-21 (0.000) | EM vs stored +9.89e-22
+0.100 0.7 two states at q=pi/2 J 1.0847 sJg +1.084734 = G +1.084734 E2 +9.16e-20 EM -2.63e-20 | res -6.52e-20 (0.000) | v1 res -1.18e-19 (0.000) | EM vs stored -3.30e-20
+0.100 0.7 two states at q=pi/2 J 1.0978 sJg +1.097474 = G +1.097817 E2 +3.57e-19 EM -3.31e-04 | res -1.18e-05 (0.000) | v1 res -6.74e-04 (0.012) | EM vs stored +0.00e+00
+0.100 0.4 one coherent state a J 1.4286 sJg +1.428571 = G +1.428571 E2 +4.70e-19 EM +6.75e-20 | res -5.37e-19 (0.000) | v1 res -4.02e-19 (0.000) | EM vs stored +1.98e-20
+0.100 0.4 three coherent state J 0.9442 sJg +0.870840 = G +0.871169 E2 -2.84e-03 EM +4.10e-05 | res +2.47e-03 (0.030) | v1 res +2.55e-03 (0.031) | EM vs stored +6.78e-20
+0.100 0.4 twelve random cohere J 0.7201 sJg +0.725962 = G +0.724267 E2 +1.68e-03 EM +1.49e-04 | res -1.36e-04 (0.002) | v1 res +1.62e-04 (0.002) | EM vs stored +2.71e-20
+0.100 0.4 lattice of 9 states  J 1.1545 sJg +1.154510 = G +1.154510 E2 -2.34e-19 EM -7.77e-21 | res +2.42e-19 (0.000) | v1 res +2.26e-19 (0.000) | EM vs stored -1.34e-20
+0.100 0.4 two states at q=pi/2 J 1.3473 sJg +1.347273 = G +1.347273 E2 -3.46e-19 EM -8.73e-20 | res +4.33e-19 (0.000) | v1 res +2.59e-19 (0.000) | EM vs stored -3.63e-20
+0.100 0.4 two states at q=pi/2 J 1.3592 sJg +1.359076 = G +1.359204 E2 +7.63e-19 EM -1.21e-04 | res -7.73e-06 (0.000) | v1 res -2.49e-04 (0.002) | EM vs stored -6.78e-20
+0.050 1.0 one coherent state a J 1.0000 sJg +1.000000 = G +1.000000 E2 +3.16e-20 EM +3.98e-19 | res -4.30e-19 (0.000) | v1 res +3.67e-19 (0.000) | EM vs stored +3.93e-21
+0.050 1.0 three coherent state J 0.7692 sJg +0.790986 = G +0.790360 E2 +3.81e-04 EM +2.26e-04 | res +1.91e-05 (0.001) | v1 res +4.71e-04 (0.024) | EM vs stored +2.71e-20
+0.050 1.0 twelve random cohere J 0.4122 sJg +0.439827 = G +0.439158 E2 +6.38e-04 EM +1.72e-04 | res -1.41e-04 (0.010) | v1 res +2.03e-04 (0.014) | EM vs stored -5.42e-20
+0.050 1.0 lattice of 9 states  J 0.5600 sJg +0.560027 = G +0.560027 E2 +6.58e-21 EM +4.10e-21 | res -1.07e-20 (0.000) | v1 res -2.49e-21 (0.000) | EM vs stored +3.53e-21
+0.050 1.0 two states at q=pi/2 J 0.8479 sJg +0.847928 = G +0.847928 E2 +3.44e-20 EM +6.37e-20 | res -9.80e-20 (0.000) | v1 res +2.93e-20 (0.000) | EM vs stored -3.60e-20
+0.050 1.0 two states at q=pi/2 J 0.8676 sJg +0.866852 = G +0.867643 E2 -1.19e-19 EM -7.82e-04 | res -9.35e-06 (0.000) | v1 res -1.57e-03 (0.076) | EM vs stored +1.08e-19
+0.050 0.7 one coherent state a J 1.1765 sJg +1.176471 = G +1.176471 E2 -6.87e-20 EM +2.58e-19 | res -1.89e-19 (0.000) | v1 res +3.26e-19 (0.000) | EM vs stored +3.21e-20
+0.050 0.7 three coherent state J 0.8490 sJg +0.862000 = G +0.861189 E2 +5.02e-04 EM +1.73e-04 | res +1.35e-04 (0.005) | v1 res +4.82e-04 (0.019) | EM vs stored +8.13e-20
+0.050 0.7 twelve random cohere J 0.4731 sJg +0.501589 = G +0.500598 E2 +1.05e-03 EM +1.25e-04 | res -1.86e-04 (0.010) | v1 res +6.31e-05 (0.003) | EM vs stored +0.00e+00
+0.050 0.7 lattice of 9 states  J 0.7086 sJg +0.708643 = G +0.708643 E2 +2.42e-20 EM +7.37e-21 | res -3.16e-20 (0.000) | v1 res -1.68e-20 (0.000) | EM vs stored +6.31e-21
+0.050 0.7 two states at q=pi/2 J 1.0195 sJg +1.019470 = G +1.019470 E2 -1.74e-19 EM -2.80e-20 | res +2.02e-19 (0.000) | v1 res +1.46e-19 (0.000) | EM vs stored +2.49e-21
+0.050 0.7 two states at q=pi/2 J 1.0403 sJg +1.039813 = G +1.040314 E2 +2.19e-19 EM -4.92e-04 | res -8.63e-06 (0.000) | v1 res -9.94e-04 (0.036) | EM vs stored -1.08e-19
+0.050 0.4 one coherent state a J 1.4286 sJg +1.428571 = G +1.428571 E2 +3.88e-20 EM +1.08e-19 | res -1.47e-19 (0.000) | v1 res +6.94e-20 (0.000) | EM vs stored -5.82e-22
+0.050 0.4 three coherent state J 0.9416 sJg +0.920030 = G +0.918973 E2 +1.60e-04 EM +8.50e-05 | res +8.12e-04 (0.020) | v1 res +9.82e-04 (0.024) | EM vs stored +2.71e-20
+0.050 0.4 twelve random cohere J 0.5859 sJg +0.609297 = G +0.607598 E2 +1.85e-03 EM +7.86e-05 | res -2.32e-04 (0.007) | v1 res -7.50e-05 (0.002) | EM vs stored +1.36e-20
+0.050 0.4 lattice of 9 states  J 0.9730 sJg +0.972965 = G +0.972965 E2 +1.47e-20 EM +3.85e-21 | res -1.86e-20 (0.000) | v1 res -1.08e-20 (0.000) | EM vs stored +8.84e-22
+0.050 0.4 two states at q=pi/2 J 1.2833 sJg +1.283261 = G +1.283261 E2 +9.63e-20 EM +1.25e-20 | res -1.09e-19 (0.000) | v1 res -8.37e-20 (0.000) | EM vs stored +5.72e-21
+0.050 0.4 two states at q=pi/2 J 1.3033 sJg +1.303146 = G +1.303350 E2 +1.71e-19 EM -1.97e-04 | res -6.19e-06 (0.000) | v1 res -4.00e-04 (0.008) | EM vs stored +8.13e-20
+squeezed at q=1.2            eta 0.7 hbar 0.050000  R4/(s2 sqrtJ) +0.0462   v1 sign +0.0462
+squeezed at q=1.2            eta 0.7 hbar 0.025000  R4/(s2 sqrtJ) +0.0479   v1 sign +0.0479
+squeezed at q=1.2            eta 0.7 hbar 0.012500  R4/(s2 sqrtJ) +0.0487   v1 sign +0.0487
+squeezed at q=1.2            eta 0.7 hbar 0.006250  R4/(s2 sqrtJ) +0.0491   v1 sign +0.0491
+squeezed at q=1.2            eta 0.7 hbar 0.003125  R4/(s2 sqrtJ) +0.0493   v1 sign +0.0493
+one-zero squeezed state at q eta 0.7 hbar 0.050000  R4/(s2 sqrtJ) +0.0229   v1 sign -0.0288
+one-zero squeezed state at q eta 0.7 hbar 0.025000  R4/(s2 sqrtJ) +0.0209   v1 sign -0.0519
+one-zero squeezed state at q eta 0.7 hbar 0.012500  R4/(s2 sqrtJ) +0.0194   v1 sign -0.0831
+one-zero squeezed state at q eta 0.7 hbar 0.006250  R4/(s2 sqrtJ) +0.0183   v1 sign -0.1259
+one-zero squeezed state at q eta 0.7 hbar 0.003125  R4/(s2 sqrtJ) +0.0174   v1 sign -0.1855
+asymmetric two-packet superp eta 0.7 hbar 0.050000  R4/(s2 sqrtJ) +0.0141   v1 sign +0.0023
+asymmetric two-packet superp eta 0.7 hbar 0.025000  R4/(s2 sqrtJ) +0.0147   v1 sign -0.0026
+asymmetric two-packet superp eta 0.7 hbar 0.012500  R4/(s2 sqrtJ) +0.0151   v1 sign -0.0101
+asymmetric two-packet superp eta 0.7 hbar 0.006250  R4/(s2 sqrtJ) +0.0154   v1 sign -0.0210
+asymmetric two-packet superp eta 0.7 hbar 0.003125  R4/(s2 sqrtJ) +0.0156   v1 sign -0.0365
+squeezed at q=1.2            eta 0.4 hbar 0.050000  R4/(s2 sqrtJ) +0.0380   v1 sign +0.0380
+squeezed at q=1.2            eta 0.4 hbar 0.025000  R4/(s2 sqrtJ) +0.0398   v1 sign +0.0398
+squeezed at q=1.2            eta 0.4 hbar 0.012500  R4/(s2 sqrtJ) +0.0406   v1 sign +0.0406
+squeezed at q=1.2            eta 0.4 hbar 0.006250  R4/(s2 sqrtJ) +0.0411   v1 sign +0.0411
+squeezed at q=1.2            eta 0.4 hbar 0.003125  R4/(s2 sqrtJ) +0.0413   v1 sign +0.0413
+one-zero squeezed state at q eta 0.4 hbar 0.050000  R4/(s2 sqrtJ) +0.0241   v1 sign +0.0111
+one-zero squeezed state at q eta 0.4 hbar 0.025000  R4/(s2 sqrtJ) +0.0226   v1 sign +0.0043
+one-zero squeezed state at q eta 0.4 hbar 0.012500  R4/(s2 sqrtJ) +0.0214   v1 sign -0.0044
+one-zero squeezed state at q eta 0.4 hbar 0.006250  R4/(s2 sqrtJ) +0.0204   v1 sign -0.0159
+one-zero squeezed state at q eta 0.4 hbar 0.003125  R4/(s2 sqrtJ) +0.0197   v1 sign -0.0313
+asymmetric two-packet superp eta 0.4 hbar 0.050000  R4/(s2 sqrtJ) +0.0107   v1 sign +0.0088
+asymmetric two-packet superp eta 0.4 hbar 0.025000  R4/(s2 sqrtJ) +0.0113   v1 sign +0.0085
+asymmetric two-packet superp eta 0.4 hbar 0.012500  R4/(s2 sqrtJ) +0.0117   v1 sign +0.0076
+asymmetric two-packet superp eta 0.4 hbar 0.006250  R4/(s2 sqrtJ) +0.0120   v1 sign +0.0061
+asymmetric two-packet superp eta 0.4 hbar 0.003125  R4/(s2 sqrtJ) +0.0122   v1 sign +0.0037
+worst {'new': 0.029776624744936888, 'v1': 0.07595567963218375} {'new': 0.04931043493849651, 'v1': 0.1854686262421842}
