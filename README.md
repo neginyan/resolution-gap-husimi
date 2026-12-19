@@ -1,12 +1,12 @@
 # resolution-gap-husimi
 
-[![DOI](https://zenodo.org/badge/DOI/<paper concept DOI>.svg)](https://doi.org/<paper concept DOI>)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415853.svg)](https://doi.org/10.5281/zenodo.25415853)
 [![verify](https://github.com/neginyan/resolution-gap-husimi/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-husimi/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code and stored outputs for the paper
 
-> Taishi Namba, *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate*, doi:[`<paper concept DOI>`](https://doi.org/<paper concept DOI>).
+> Taishi Namba, *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate*, doi:[`10.5281/zenodo.25415853`](https://doi.org/10.5281/zenodo.25415853).
 
 A quantum state is observed through a Gaussian blur of width σ in phase space, and its entropy production along a Hamiltonian flow with *d* degrees of freedom is compared with the maximal strain rate.
 At the Husimi scale (the blur of minimum uncertainty, η = ħ/(2σ²) = 1) one quantity decides how close the two can come: the Fisher information *J* of the Husimi function, measured in units of σ⁻².
